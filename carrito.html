@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Teléfonos Reacondicionados</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="busqueda.html">Búsqueda</a></li>
+        </ul>
+    </nav>
+
+    <section class="contenido">
+        <h2>Carrito de Compra</h2>
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio Unitario</th>
+                <th>Subtotal</th>
+            </tr>
+            <tr>
+                <td>iPhone 12</td>
+                <td><input type="number" value="1" min="1" class="cantidad" onchange="calcularTotal()"></td>
+                <td>$2,800 MXN</td>
+                <td class="subtotal">$2,800 MXN</td>
+            </tr>
+            <tr>
+                <td>Samsung S21 ultra</td>
+                <td><input type="number" value="1" min="1" class="cantidad" onchange="calcularTotal()"></td>
+                <td>$3,500 MXN</td>
+                <td class="subtotal">$3,500 MXN</td>
+            </tr>
+            <tr>
+                <td>iPhone 14</td>
+                <td><input type="number" value="2" min="1" class="cantidad" onchange="calcularTotal()"></td>
+                <td>$4,000 MXN</td>
+                <td class="subtotal">$8,000 MXN</td>
+            </tr>
+        </table>
+        <h3>Total: <span id="total-carrito">$14,300 MXN</span></h3>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

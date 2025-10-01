@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO U2 PROGRAMACION WEB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="busqueda.html">Búsqueda</a></li>
+        </ul>
+    </nav>
+
+    <section class="contenido">
+        <div class="banner">
+            <h1>Teléfonos Reacondicionados</h1>
+            <p>Las mejores marcas, los mejores PRECIOS</p>
+        </div>
+        
+        <div id="saludo-dinamico"></div>
+        
+        <h2>Categorías Destacadas</h2>
+        <ul>
+            <li>iPhone Reacondicionados</li>
+            <li>Android Reacondicionados</li>
+            
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        
+        const saludo = document.getElementById('saludo-dinamico');
+        const ahora = new Date();
+        saludo.innerHTML = `<p>Hoy es ${ahora.toLocaleDateString('es-MX')}. ¡Bienvenido!</p>`;
+    </script>
+</body>
+</html>
